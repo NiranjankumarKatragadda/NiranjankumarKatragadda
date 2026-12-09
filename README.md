@@ -6,7 +6,6 @@
 
   <p>
     <a href="https://niranjankumarkatragadda.github.io"><img src="https://img.shields.io/badge/Portfolio-niranjankumarkatragadda.github.io-0A66C2?style=for-the-badge" alt="Portfolio" /></a>
-    <a href="https://instagram.com/heychipguy"><img src="https://img.shields.io/badge/Instagram-%40heychipguy-E4405F?style=for-the-badge" alt="Instagram" /></a>
     <a href="mailto:nkveriflabs@gmail.com"><img src="https://img.shields.io/badge/Hire_Me-nkveriflabs%40gmail.com-D14836?style=for-the-badge" alt="Hire Me" /></a>
   </p>
 </div>
@@ -63,4 +62,3 @@ I specialize in **Digital IP Functional Verification (SystemVerilog / Cocotb)** 
 
 ### 🤝 Let's Collaborate!
 * **Consulting & IP Verification:** Looking for functional verification support, custom testbenches, or protocol VIP? Reach out via [NK Verif Labs](https://niranjankumarkatragadda.github.io) or **nkveriflabs@gmail.com**.
-* **Daily Chip Design Content:** Follow **[@heychipguy](https://instagram.com/heychipguy)** on Instagram for daily VLSI concepts and semiconductor tips.
